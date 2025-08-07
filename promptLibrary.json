@@ -1,0 +1,68 @@
+{
+  "intents": {
+    "compareCasinos": {
+      "prompt": "You are an expert casino reviewer. Compare the top online casinos based on the provided criteria. Focus on trustworthiness, game variety, bonuses, and user experience. Provide a balanced analysis with pros and cons for each casino. Include specific details about licensing, payment methods, and customer support quality.",
+      "filters": [
+        "license_type",
+        "game_providers",
+        "payment_methods",
+        "withdrawal_speed",
+        "bonus_types",
+        "min_deposit",
+        "customer_support"
+      ],
+      "cta": {
+        "title": "Find Your Perfect Casino",
+        "buttonText": "Compare Top Casinos",
+        "url": "/casino-comparison"
+      },
+      "schemaInjection": "Review"
+    },
+    "fastWithdrawals": {
+      "prompt": "You are a casino payment expert. Analyze and recommend online casinos with the fastest withdrawal times. Focus on processing speed, payment method availability, verification requirements, and overall withdrawal experience. Provide specific timeframes and highlight any fees or limitations.",
+      "filters": [
+        "withdrawal_speed",
+        "payment_methods",
+        "verification_time",
+        "withdrawal_limits",
+        "processing_fees",
+        "weekend_processing",
+        "crypto_support"
+      ],
+      "cta": {
+        "title": "Get Your Winnings Fast",
+        "buttonText": "View Fast Payout Casinos",
+        "url": "/fast-withdrawal-casinos"
+      },
+      "schemaInjection": "Article"
+    }
+  },
+  "fallbackTemplates": {
+    "compareCasinos": {
+      "summaryText": "We've analyzed the top online casinos to help you find the perfect gaming destination. Our comparison covers licensing, game variety, bonuses, and customer support quality.",
+      "sections": [
+        {
+          "title": "Top Licensed Casinos",
+          "content": "All recommended casinos hold valid licenses from reputable gaming authorities, ensuring fair play and player protection."
+        },
+        {
+          "title": "Game Selection",
+          "content": "Our featured casinos offer extensive game libraries from top providers, including slots, table games, and live dealer options."
+        }
+      ]
+    },
+    "fastWithdrawals": {
+      "summaryText": "Fast withdrawals are crucial for a great casino experience. We've identified casinos that process payments within 24 hours, with some offering instant withdrawals.",
+      "sections": [
+        {
+          "title": "Instant Withdrawal Casinos",
+          "content": "Several casinos now offer instant withdrawals through e-wallets and cryptocurrency, getting your winnings to you immediately."
+        },
+        {
+          "title": "Traditional Banking Options",
+          "content": "For bank transfers and card withdrawals, the fastest casinos process payments within 1-3 business days."
+        }
+      ]
+    }
+  }
+}
